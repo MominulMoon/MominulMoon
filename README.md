@@ -9,7 +9,7 @@
 ## 🧠 Competitive Programmer | 💻 Web Developer | 🎮 Game Developer
 
 🎓 **CSE Undergraduate @ RUET (Bangladesh)**  
-⚔️ Passionate about **Competitive Programming**  
+⚔️ Passionate about **Competitive Programming**  & **Web Development** <br>
 🚀 Problem Solver | Code Enthusiast | Tech Explorer
 
 > _“First, solve the problem. Then, write the code.”_
@@ -34,8 +34,8 @@
 <!-- Replace YOUR_CF_HANDLE with your real Codeforces username -->
 
 <p align="center">
-  <a href="https://codeforces.com/profile/YOUR_CF_HANDLE">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=YOUR_CF_HANDLE&theme=tokyonight" />
+  <a href="https://codeforces.com/profile/Mominul_Moon">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Mominul_Moon&theme=tokyonight" />
   </a>
 </p>
 
@@ -44,10 +44,10 @@
 ## 🏆 CP Profiles
 
 <p align="center">
-  <a href="https://codeforces.com/profile/YOUR_CF_HANDLE">
+  <a href="https://codeforces.com/profile/Mominul_Moon">
     <img src="https://img.shields.io/badge/Codeforces-Competitive%20Programmer-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white"/>
   </a>
-  <a href="https://leetcode.com/YOUR_LEETCODE_HANDLE">
+  <a href="https://leetcode.com/u/mominul_moon/">
     <img src="https://img.shields.io/badge/LeetCode-Problem%20Solver-ffa116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
 </p>
@@ -94,14 +94,14 @@
 
 ---
 
-## 📊 GitHub Stats (Dark Anime Theme)
+## 📊 GitHub Stats 
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MM-Moon-Babu&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MominulMoon&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MM-Moon-Babu&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MominulMoon&layout=compact&theme=tokyonight" />
 </p>
 
 ---
