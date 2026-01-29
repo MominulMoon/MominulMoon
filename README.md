@@ -121,7 +121,7 @@
 
 <div align="center">
 
-### 🌌 _“Code like a warrior. Think like a strategist.”_ ⚔️
+### 🌌 _“Learn , Code & Think.”_ ⚔️
 
 ⭐ **If you like my work, don’t forget to star my repositories!**
 
