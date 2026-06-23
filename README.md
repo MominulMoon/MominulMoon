@@ -1,4 +1,4 @@
-# 🌙 Konichiwa, I'm MD. Moon Babu 👋
+# Konichiwa, I'm MD. Moon Babu 
 
 <div align="center">
   <img height="320" width="720" src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" />
@@ -6,17 +6,17 @@
 
 ---
 
-## 🧠 Competitive Programmer | 💻 Web Developer | 🎮 Game Developer
+## Competitive Programmer |  Web Developer |  Game Developer
 
-🎓 **CSE Undergraduate @ RUET (Bangladesh)**  
-⚔️ Passionate about **Competitive Programming**  & **Web Development** <br>
-🚀 Problem Solver | Code Enthusiast | Tech Explorer
+- **CSE Undergraduate @ RUET (Bangladesh)**  
+- Passionate about **Competitive Programming**  & **Web Development** <br>
+- Problem Solver | Code Enthusiast | Tech Explorer
 
 > _“First, solve the problem. Then, write the code.”_
 
 ---
 
-## ⚔️ Competitive Programming Focus
+## Competitive Programming Focus
 
 - 🔹 Strong foundation in **Data Structures & Algorithms**
 - 🔹 Regular practice on **Codeforces & LeetCode**
@@ -29,7 +29,7 @@
 
 ---
 
-## 🥇 Codeforces Live Stats
+## Codeforces Live Stats
 
 <!-- Replace YOUR_CF_HANDLE with your real Codeforces username -->
 
@@ -41,7 +41,7 @@
 
 ---
 
-## 🏆 CP Profiles
+## CP Profiles
 
 <p align="center">
   <a href="https://codeforces.com/profile/Mominul_Moon">
@@ -54,27 +54,27 @@
 
 ---
 
-## 🛠️ Languages & Tools
+## Languages & Tools
 
-### 🧮 Programming Languages
+### Programming Languages
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,java,python,c" />
 </p>
 
-### 🌐 Web Development
+### Web Development
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express" />
 </p>
 
-### 🎮 Game Development
+### Game Development
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=godot" />
 </p>
 
-### 🧰 Tools & Platforms
+### Tools & Platforms
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vscode,git,github" />
@@ -82,7 +82,7 @@
 
 ---
 
-## 🎮 Game Development (Godot)
+##  Game Development (Godot)
 
 - 🔹 Experience with **Godot Engine**
 - 🔹 GDScript & game logic implementation
@@ -90,11 +90,11 @@
 - 🔹 Scene system, animation & physics
 - 🔹 Input handling & UI basics
 
-> 🎯 Goal: Combine **logic + creativity** to build fun games
+>  Goal: Combine **logic + creativity** to build fun games
 
 ---
 
-## 📊 GitHub Stats 
+## GitHub Stats 
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=MominulMoon&show_icons=true&theme=tokyonight" />
@@ -106,7 +106,7 @@
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="mailto:m.mmoon1527@gmail.com">
@@ -121,13 +121,11 @@
 
 <div align="center">
 
-### 🌌 _“Learn , Code & Think.”_ ⚔️
+### _“Learn , Code & Think.”_ 
 
 ⭐ **If you like my work, don’t forget to star my repositories!**
 
 <div align="center">
-  <img height="360" width="640" src="assets\15682.gif" />
+  <img height="360" width="640" src="" />
     </div>
-
-
 </div>
