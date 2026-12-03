@@ -1,131 +1,53 @@
-# Konichiwa, I'm MD. Moon Babu 
-
 <div align="center">
-  <img height="320" width="720" src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" />
-</div>
 
----
+# MD. Moon Babu
 
-## Competitive Programmer |  Web Developer |  Game Developer
+CSE undergraduate at RUET, Bangladesh
 
-- **CSE Undergraduate @ RUET (Bangladesh)**  
-- Passionate about **Competitive Programming**  & **Web Development** <br>
-- Problem Solver | Code Enthusiast | Tech Explorer
-
-> _“First, solve the problem. Then, write the code.”_
-
----
-
-## Competitive Programming Focus
-
-- 🔹 Strong foundation in **Data Structures & Algorithms**
-- 🔹 Regular practice on **Codeforces & LeetCode**
-- 🔹 Comfortable with **C++ | Java | Python**
-- 🔹 Key areas:
-  - Arrays, Strings, Recursion
-  - Linked List, Stack, Queue
-  - Binary Search, Two Pointers
-  - STL, Time & Space Complexity
-
----
-
-## Codeforces Live Stats
-
-<!-- Replace YOUR_CF_HANDLE with your real Codeforces username -->
-
-<p align="center">
+<p>
   <a href="https://codeforces.com/profile/Mominul_Moon">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Mominul_Moon&theme=tokyonight" />
-  </a>
-</p>
-
----
-
-## CP Profiles
-
-<p align="center">
-  <a href="https://codeforces.com/profile/Mominul_Moon">
-    <img src="https://img.shields.io/badge/Codeforces-Competitive%20Programmer-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Codeforces-Mominul__Moon-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" />
   </a>
   <a href="https://leetcode.com/u/mominul_moon/">
-    <img src="https://img.shields.io/badge/LeetCode-Problem%20Solver-ffa116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-</p>
-
----
-
-## Languages & Tools
-
-### Programming Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,python,c" />
-</p>
-
-### Web Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express" />
-</p>
-
-### Game Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=godot" />
-</p>
-
-### Tools & Platforms
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github" />
-</p>
-
----
-
-##  Game Development (Godot)
-
-- 🔹 Experience with **Godot Engine**
-- 🔹 GDScript & game logic implementation
-- 🔹 2D gameplay mechanics
-- 🔹 Scene system, animation & physics
-- 🔹 Input handling & UI basics
-
->  Goal: Combine **logic + creativity** to build fun games
-
----
-
-## GitHub Stats 
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MominulMoon&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MominulMoon&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## Connect With Me
-
-<p align="center">
-  <a href="mailto:m.mmoon1527@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-MD.Moon.Babu-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LeetCode-mominul__moon-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="https://www.linkedin.com/in/md-moon-babu-75b335322/">
-    <img src="https://img.shields.io/badge/LinkedIn-MD%20Moon%20Babu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-MD%20Moon%20Babu-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:m.mmoon1527@gmail.com">
+    <img src="https://img.shields.io/badge/Email-m.mmoon1527@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
----
+</div>
+
+I study Computer Science and Engineering at RUET. Most of my time goes into competitive programming, building web apps, and making 2D games in Godot.
+
+## What I work on
+
+| Competitive programming | Web development | Game development |
+| :--- | :--- | :--- |
+| Regular practice on Codeforces and LeetCode in C++, Java, and Python. Focus areas include arrays, strings, recursion, linked lists, stacks, queues, binary search, two pointers, STL, and time and space complexity. | Building interfaces and backend services with HTML, CSS, JavaScript, React, Node.js, and Express. | Making 2D games in Godot with GDScript. Working with the scene system, animations, physics, input handling, and game UI. |
+
+## Tech stack
+
+| Area | Tools |
+| :--- | :--- |
+| Languages | <img height="32" src="https://skillicons.dev/icons?i=cpp,c,java,python" alt="C++, C, Java, Python" /> |
+| Web | <img height="32" src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express" alt="HTML, CSS, JavaScript, React, Node.js, Express" /> |
+| Game dev | <img height="32" src="https://skillicons.dev/icons?i=godot" alt="Godot" /> |
+| Workflow | <img height="32" src="https://skillicons.dev/icons?i=vscode,git,github" alt="VS Code, Git, GitHub" /> |
+
+## Stats
 
 <div align="center">
-
-### _“Learn , Code & Think.”_ 
-
-⭐ **If you like my work, don’t forget to star my repositories!**
-
-<div align="center">
-  <img height="360" width="640" src="" />
-    </div>
+  <p>
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=MominulMoon&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MominulMoon&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  </p>
+  <p>
+    <a href="https://codeforces.com/profile/Mominul_Moon">
+      <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Mominul_Moon&theme=tokyonight" alt="Codeforces stats" />
+    </a>
+  </p>
 </div>
