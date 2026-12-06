@@ -85,7 +85,6 @@
   <img src="./assets/connected.gif" alt="Connect with MD. Moon Babu" width="350" height="200" />
 </div>
 
-- 😄 Pronouns: **He/Him**
 
 - ⚡ Fun Facts:
 
